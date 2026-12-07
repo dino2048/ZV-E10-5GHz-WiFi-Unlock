@@ -2,6 +2,9 @@
 
 **简体中文** | [English](README.md)
 
+> [!TIP]
+> **新用户推荐使用纯内存插件版 [ZV-E10-Mods](https://github.com/dino2048/ZV-E10-Mods)**：零写 `/usr` 分区、零写 Backup 属性、随时一行卸载，还附带 **ISO AUTO 最小快门速度** 解锁，且与 [Custom LUT](https://github.com/dino2048/ZV-E10-Custom-LUT) 无缝共存。本仓库继续保留作为技术原理记录与旧版还原工具（`tools/restore.arm`）；已安装旧版的用户可通过 `ZV-E10-Mods` 的 `detect` 与 `restore-legacy-5g` 安全还原回原厂后再切换。
+
 ## 你知道吗？
 
 ZV-E10 与第一代 A7C 使用相同的 Murata Type 1DR 无线模块和 Broadcom BCM4339 芯片。而且固件里面已经有索尼原生的 2.4/5 GHz 频带菜单，只是被索尼隐藏了。详见[技术说明](docs/technical.zh-CN.md)。

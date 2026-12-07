@@ -2,6 +2,9 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+> [!TIP]
+> **New users are recommended to use the in-memory plugin [ZV-E10-Mods](https://github.com/dino2048/ZV-E10-Mods)**: zero writes to `/usr` and Backup properties, one-line uninstall, plus **ISO AUTO Min. SS** unlock and seamless coexistence with [Custom LUT](https://github.com/dino2048/ZV-E10-Custom-LUT). This repository remains maintained for technical documentation and legacy restoration (`tools/restore.arm`); existing users can safely revert to stock and migrate via `ZV-E10-Mods`'s `detect` and `restore-legacy-5g`.
+
 ## Fun fact
 
 The ZV-E10 and original A7C share the Murata Type 1DR wireless module and Broadcom BCM4339 chip. The firmware already contains Sony's native 2.4/5 GHz band menu, hidden by Sony. See [technical notes](docs/technical.md).
