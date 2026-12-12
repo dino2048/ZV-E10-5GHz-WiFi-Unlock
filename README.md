@@ -41,7 +41,7 @@ Supported firmware: **2.02 (`30110_05.2025031501`)** and **2.03 (`30110_06.20260
 
 ## Back up before installation
 
-**Strongly recommended: connect the camera to a computer using a USB-C data cable and back up its entire eMMC user area and B0/B1 with [zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit), read each region twice, verify the saved-file hashes and compare both passes (see the installation guide).** If firmware flashing fails, additional external hardware can be used for fastboot recovery.
+**Strongly recommended: connect the camera to a computer using a USB-C data cable and complete one full raw eMMC backup (user area and B0/B1) with [zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) and verify the saved-file hashes (only once per camera; future plugin upgrades do not require backing up again; see the installation guide).** If firmware flashing fails, additional external hardware can be used for fastboot recovery.
 
 ## Install with an AI agent
 

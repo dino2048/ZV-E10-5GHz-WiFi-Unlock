@@ -41,7 +41,7 @@ ZV-E10 与第一代 A7C 使用相同的 Murata Type 1DR 无线模块和 Broadcom
 
 ## 安装前备份
 
-建议先用 [zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 对本机 eMMC 用户区和 B0/B1 各读取两遍，校验保存文件哈希并比较结果。备份与恢复准备见[安装说明](docs/install.zh-CN.md)。
+首次修改前，建议先用 [zv-e10-toolkit](https://github.com/dino2048/zv-e10-toolkit) 备份一次本机 eMMC（用户区和 B0/B1）并校验哈希；同一台相机只需备份一次，后续升级或安装其他插件无需重复备份。备份与恢复准备见[安装说明](docs/install.zh-CN.md)。
 
 ## 用 AI Agent 安装
 
